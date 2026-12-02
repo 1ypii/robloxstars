@@ -1,0 +1,10 @@
+{
+  "name": "robloxstars",
+  "compatibility_date": "2026-12-01",
+  "main": "src/index.js",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/data/*"]
+  }
+}
