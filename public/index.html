@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>robloxstars</title>
+  <meta name="description" content="every roblox star creator in one place">
+  <meta property="og:title" content="robloxstars">
+  <meta property="og:description" content="every roblox star creator in one place">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="/star.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Prompt:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="wordmark"><img src="/star.svg" alt="" width="16" height="16">robloxstars</a>
+    <nav class="tabs">
+      <button type="button" class="tab on" data-view="all">stars</button>
+      <button type="button" class="tab" data-view="new">new</button>
+      <button type="button" class="tab" data-view="left">left</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>roblox star creators</h1>
+    </div>
+    <div class="stats">
+      <div><div class="stat-num" id="statTotal">0</div><div class="stat-label">star creators</div></div>
+      <div><div class="stat-num" id="statVerified">0</div><div class="stat-label">verified</div></div>
+      <div><div class="stat-num" id="statNew">0</div><div class="stat-label">new this month</div></div>
+    </div>
+  </section>
+
+  <section class="bar">
+    <input id="search" type="search" placeholder="search a name" autocomplete="off" spellcheck="false" maxlength="40">
+    <select id="sort" aria-label="sort">
+      <option value="roster">default</option>
+      <option value="az">a to z</option>
+      <option value="newest">newest</option>
+    </select>
+    <button type="button" class="chip" id="verifiedOnly" aria-pressed="false">verified only</button>
+    <span class="count" id="count"></span>
+  </section>
+
+  <main>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden></div>
+  </main>
+
+</body>
+</html>
